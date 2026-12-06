@@ -27,7 +27,7 @@ const defaultThings: string[] = [
 ];
 
 export const defaultLoveLetterParagraphs: string[] = [
-  "To my Ahmed, loving you is the easiest and most beautiful thing I've ever done.",
+  "To my dodo, loving you is the easiest and most beautiful thing I've ever done.",
   "You are my safe place, my warmth, and the only person I can be truly myself with.",
   "I love the man you are—your gentle heart, your reassuring voice, and your sweet smile.",
   "I choose you through the easy days and the hard ones, today and for all our years ahead.",
