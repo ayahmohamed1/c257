@@ -45,7 +45,7 @@ const ahmedGift: GiftData = {
   birthdayText:
     "I fell so deeply in love with the most handsome and precious man in my life. 🤍",
   balloonImage: "/images/cat.png",
-  birthdayWishesTitle: "Happy 24th Birthday, Yunis! 🎂✨",
+  birthdayWishesTitle: "Happy 24th Birthday, dodo! 🎂✨",
   birthdayWishesMessage:
     "Happy 24th birthday to my favorite person and best future husband! You make my whole world brighter with your laughter, warmth, and handsome smile. I’m so lucky to have you, and I can't wait to be by your wife forever. Wishing you endless happiness, peace, and love. Happy birthday, dodo! 🤍✨",
   thingsWeWannaDo: defaultThings,
